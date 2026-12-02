@@ -11,44 +11,47 @@
     <artifactId>DesignPatterns</artifactId>
     <version>1.0-SNAPSHOT</version>
 
+    <!-- Common settings for all assignments -->
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <javafx.version>21.0.6</javafx.version>
+        <jackson.version>2.18.11</jackson.version>
     </properties>
 
     <dependencies>
 
-        <!-- JavaFX dependency for Memento assignment -->
+        <!-- JavaFX for GUI assignments -->
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
             <version>${javafx.version}</version>
         </dependency>
 
-        <!-- Jackson dependency for API Facade assignment -->
+        <!-- Jackson for API Facade assignment -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-core</artifactId>
-            <version>2.18.11</version>
+            <version>${jackson.version}</version>
         </dependency>
 
     </dependencies>
 
     <build>
 
+        <!-- Source folder for all assignments -->
         <sourceDirectory>src</sourceDirectory>
 
         <plugins>
 
-            <!-- Java compiler plugin -->
+            <!-- Compile all Java assignments -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
             </plugin>
 
-            <!-- JavaFX plugin for Memento assignment -->
+            <!-- JavaFX application configuration -->
             <plugin>
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
